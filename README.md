@@ -17,7 +17,7 @@ Select a title or animation to open the project, including full-length footage a
 
 | [**Five-Finger Manipulation Between Pegs**](https://github.com/aibrainarchitect/dexterous-manipulation-between-pegs) | [**Robotic Craftsmanship**](https://github.com/aibrainarchitect/robotic-craftsmanship) |
 | :--- | :--- |
-| [![Five-finger hand closing around a bowl on hardware](previews/five-finger-grasp.gif)](https://github.com/aibrainarchitect/dexterous-manipulation-between-pegs) | [![Simulated ironing with one hand guiding the fabric](previews/seam-pressing.gif)](https://github.com/aibrainarchitect/robotic-craftsmanship) |
+| [![Five-finger hand closing around a bowl on hardware](previews/five-finger-grasp.gif)](https://github.com/aibrainarchitect/dexterous-manipulation-between-pegs) | [![Close-up of fingers pressing the seam beside the iron](previews/fingertip-press.gif)](https://github.com/aibrainarchitect/robotic-craftsmanship) |
 | **Hardware trial** · Reduced speed for safety | **Simulation study** · A master dressmaker’s ironing technique |
 | I developed hand retargeting for a five-finger robot. The clip shows the grasp. Ongoing work combines motion planning and residual RL to clear conveyor pegs during extraction. | I studied how a dressmaker guides fabric with one hand while pressing a seam with the other, then reproduced the coordination in a dual-arm simulation. |
 | Teleoperation · Grasp planning · Residual RL | Newton VBD · Fabric simulation · Bimanual control |
